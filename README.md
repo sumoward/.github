@@ -12,3 +12,4 @@ Because GitHub automatically inherits default community files from this `.github
 - [`SECURITY.md`](SECURITY.md) — Privacy-first principles and how to report security issues responsibly.
 - [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) — Lightweight checklist for pull requests.
 - [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) — Structured Bug Report and Feature / Experiment Idea forms.
+- [`FUNDING.yml`](FUNDING.yml) — Default GitHub Sponsors link enabling the **Sponsor** button across public repos.
