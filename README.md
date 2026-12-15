@@ -13,3 +13,12 @@ Because GitHub automatically inherits default community files from this `.github
 - [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) — Lightweight checklist for pull requests.
 - [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) — Structured Bug Report and Feature / Experiment Idea forms.
 - [`FUNDING.yml`](FUNDING.yml) — Default GitHub Sponsors link enabling the **Sponsor** button across public repos.
+
+## Documentation
+
+- [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) — Default code of conduct inherited by public repositories that do not define their own.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — How to report issues, suggest experiments, and submit pull requests.
+- [`SECURITY.md`](SECURITY.md) — How to report security issues responsibly.
+- Licence: MIT — see [`LICENSE`](LICENSE).
+
+No wiki seed or wiki link is added for this repository: it exists to provide default community health files and templates, not project documentation.
